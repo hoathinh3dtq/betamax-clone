@@ -1,0 +1,73 @@
+{
+  "clone": "http://localhost:3100",
+  "source": "https://therighthairstyles.com",
+  "threshold": 0.005,
+  "mode": "live-noise-floor",
+  "results": [
+    {
+      "route": "/",
+      "viewport": "desktop",
+      "signal": 0.1133,
+      "noise": 0.0315,
+      "delta": 0.0818,
+      "flagged": true
+    },
+    {
+      "route": "/",
+      "viewport": "mobile",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "signal": null,
+      "noise": null,
+      "delta": null,
+      "flagged": true
+    },
+    {
+      "route": "/10-best-jane-fonda-hairstyles/",
+      "viewport": "desktop",
+      "signal": 0.2469,
+      "noise": 0.0282,
+      "delta": 0.2187,
+      "flagged": true
+    },
+    {
+      "route": "/10-best-jane-fonda-hairstyles/",
+      "viewport": "mobile",
+      "signal": 0.5054,
+      "noise": 0,
+      "delta": 0.5054,
+      "flagged": true
+    },
+    {
+      "route": "/author/abby-burns/",
+      "viewport": "desktop",
+      "signal": 0.0056,
+      "noise": 0.0394,
+      "delta": 0,
+      "flagged": false
+    },
+    {
+      "route": "/author/abby-burns/",
+      "viewport": "mobile",
+      "signal": 0,
+      "noise": 0,
+      "delta": 0,
+      "flagged": false
+    },
+    {
+      "route": "/category/celebrity-hairstyles/",
+      "viewport": "desktop",
+      "signal": 0.0356,
+      "noise": 0.0388,
+      "delta": 0,
+      "flagged": false
+    },
+    {
+      "route": "/category/celebrity-hairstyles/",
+      "viewport": "mobile",
+      "signal": 0.111,
+      "noise": 0.0288,
+      "delta": 0.0822,
+      "flagged": true
+    }
+  ]
+}

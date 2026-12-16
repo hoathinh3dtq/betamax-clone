@@ -1,0 +1,33 @@
+{
+  "source": "https://therighthairstyles.com/",
+  "capturedAt": "2026-12-16",
+  "note": "Measured from the live reference with mimic/lib/measure.js. No motion/WebGL surfaces detected (see feasibility). Screenshot diffs omitted: ImageMagick compare unavailable on Windows.",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "probes": [
+        { "selector": "body", "metrics": { "w": 1425, "h": 11805 }, "color": "rgb(34, 34, 33)", "background": "rgb(255, 255, 255)", "fontSize": "16px", "tol": 8 },
+        { "selector": "h1", "metrics": { "w": 525, "h": 94 }, "color": "rgb(34, 25, 12)", "background": "rgba(0, 0, 0, 0)", "fontSize": "36px", "tol": 8 },
+        { "selector": "h2", "metrics": { "w": 720, "h": 111 }, "color": "rgb(34, 25, 12)", "background": "rgba(0, 0, 0, 0)", "fontSize": "48px", "tol": 8 },
+        { "selector": "h3", "metrics": { "w": 304, "h": 32 }, "color": "rgb(34, 25, 12)", "background": "rgba(0, 0, 0, 0)", "fontSize": "24px", "tol": 8 },
+        { "selector": "header", "metrics": { "w": 1425, "h": 100 }, "color": "rgb(34, 34, 33)", "background": "rgb(246, 238, 226)", "fontSize": "16px", "tol": 8 },
+        { "selector": "footer", "metrics": { "w": 1425, "h": 478 }, "color": "rgb(34, 34, 33)", "background": "rgba(0, 0, 0, 0)", "fontSize": "16px", "tol": 12 },
+        { "selector": "main", "metrics": { "w": 1425, "h": 11157 }, "color": "rgb(34, 34, 33)", "background": "rgba(0, 0, 0, 0)", "fontSize": "16px", "tol": 12 }
+      ]
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "probes": [
+        { "selector": "body", "metrics": { "w": 390, "h": 14852 }, "color": "rgb(34, 34, 33)", "background": "rgb(255, 255, 255)", "fontSize": "16px", "tol": 10 },
+        { "selector": "h1", "metrics": { "w": 358, "h": 94 }, "color": "rgb(34, 25, 12)", "background": "rgba(0, 0, 0, 0)", "fontSize": "36px", "tol": 8 },
+        { "selector": "h2", "metrics": { "w": 358, "h": 85 }, "color": "rgb(34, 25, 12)", "background": "rgba(0, 0, 0, 0)", "fontSize": "32px", "tol": 8 },
+        { "selector": "h3", "metrics": { "w": 310, "h": 32 }, "color": "rgb(34, 25, 12)", "background": "rgba(0, 0, 0, 0)", "fontSize": "24px", "tol": 8 },
+        { "selector": "header", "metrics": { "w": 390, "h": 80 }, "color": "rgb(34, 34, 33)", "background": "rgb(246, 238, 226)", "fontSize": "16px", "tol": 8 },
+        { "selector": "footer", "metrics": { "w": 390, "h": 840 }, "color": "rgb(34, 34, 33)", "background": "rgba(0, 0, 0, 0)", "fontSize": "16px", "tol": 14 },
+        { "selector": "main", "metrics": { "w": 390, "h": 13932 }, "color": "rgb(34, 34, 33)", "background": "rgba(0, 0, 0, 0)", "fontSize": "16px", "tol": 14 }
+      ]
+    }
+  }
+}

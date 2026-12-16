@@ -1,0 +1,46 @@
+{
+  "origin": "https://therighthairstyles.com",
+  "order": [
+    "ext-00-font-theme.css",
+    "ext-01-main.min.css",
+    "ext-02-css2.css",
+    "ext-03-slick.css",
+    "head-inline-00-8e0e6fe3ca82.css",
+    "head-inline-01-2ea1bacaaa1e.css"
+  ],
+  "external": [
+    {
+      "file": "ext-00-font-theme.css",
+      "url": "https://therighthairstyles.com/wp-content/plugins/theia-post-slider-premium/dist/css/font-theme.css?ver=2.7.7",
+      "fromSlug": "10-best-jane-fonda-hairstyles"
+    },
+    {
+      "file": "ext-01-main.min.css",
+      "url": "https://therighthairstyles.com/wp-content/themes/therighthairstyles/dist/css/main.min.css?ver=1.3.89",
+      "fromSlug": "10-best-jane-fonda-hairstyles"
+    },
+    {
+      "file": "ext-02-css2.css",
+      "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap",
+      "fromSlug": "10-best-jane-fonda-hairstyles"
+    },
+    {
+      "file": "ext-03-slick.css",
+      "url": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css?ver=1.3.89",
+      "fromSlug": "index"
+    }
+  ],
+  "inline": [
+    {
+      "file": "head-inline-00-8e0e6fe3ca82.css",
+      "hash": "8e0e6fe3ca82",
+      "fromSlug": "10-best-jane-fonda-hairstyles"
+    },
+    {
+      "file": "head-inline-01-2ea1bacaaa1e.css",
+      "hash": "2ea1bacaaa1e",
+      "fromSlug": "10-best-jane-fonda-hairstyles"
+    }
+  ],
+  "generatedFrom": "docs\\research\\raw-html"
+}

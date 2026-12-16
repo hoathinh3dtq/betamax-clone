@@ -1,0 +1,42 @@
+{
+  "paths": {
+    "/10-best-jane-fonda-hairstyles/": "10-best-jane-fonda-hairstyles",
+    "/author/abby-burns/": "author__abby-burns",
+    "/category/celebrity-hairstyles/": "category__celebrity-hairstyles",
+    "/": "index"
+  },
+  "meta": {
+    "/10-best-jane-fonda-hairstyles/": {
+      "title": "30 Best Jane Fonda Hairstyles",
+      "description": "",
+      "ogImage": "https://i0.wp.com/therighthairstyles.com/wp-content/uploads/2013/12/jane-fonda-hairstyles-featured.jpg?fit=1280%2C720&amp;ssl=1",
+      "lang": "en"
+    },
+    "/author/abby-burns/": {
+      "title": "Abby Burns, Author at The Right Hairstyles",
+      "description": "",
+      "ogImage": "https://secure.gravatar.com/avatar/79145d8e43869f9bd2fdb4eb12b2fe56?s=500&amp;d=mm&amp;r=g",
+      "lang": "en"
+    },
+    "/category/celebrity-hairstyles/": {
+      "title": "Celebrity Hairstyles and Haircuts in 2026 - The Right Hairstyles",
+      "description": "Want to know more about celebrity hairstyles? Find the latest and trendy celebrity haircuts and styles in 2026 at The Right Hairstyles.",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "/": {
+      "title": "AI Hairstyle Changer &amp; Haircut Generator – Try On Haircuts Online",
+      "description": "Our virtual AI haircut generator matches styles to your face shape. Upload a selfie and try 100+ hairstyles on your face in seconds. Free version available!",
+      "ogImage": "https://therighthairstyles.com/wp-content/uploads/2024/11/The-Right-Hairstyles-Free-AI-Hairstyle-Generator.jpg",
+      "lang": "en"
+    }
+  },
+  "families": {
+    "author": [
+      "abby-burns"
+    ],
+    "category": [
+      "celebrity-hairstyles"
+    ]
+  }
+}
