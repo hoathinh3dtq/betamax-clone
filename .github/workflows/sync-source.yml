@@ -42,3 +42,4 @@ jobs:
           fi
           git commit -m "chore: auto-sync source content $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+# trigger rescan
