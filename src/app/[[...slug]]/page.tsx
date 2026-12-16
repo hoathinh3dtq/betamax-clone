@@ -5,6 +5,9 @@ import { decodeEntities, listRouteSlugs, loadRoute, slugArrToKey } from "@/lib/r
 
 export const dynamicParams = false;
 
+// ISR: pages are prerendered, then revalidated at most once per hour.
+export const revalidate = 3600;
+
 type Params = { slug?: string[] };
 
 export function generateStaticParams(): Params[] {
