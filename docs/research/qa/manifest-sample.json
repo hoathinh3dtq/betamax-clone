@@ -1,0 +1,62 @@
+{
+  "paths": {
+    "/": "index",
+    "/10-best-jane-fonda-hairstyles/": "10-best-jane-fonda-hairstyles",
+    "/bobs-for-round-faces/": "bobs-for-round-faces",
+    "/category/celebrity-hairstyles/": "category__celebrity-hairstyles",
+    "/category/hair-advice/": "category__hair-advice",
+    "/author/abby-burns/": "author__abby-burns",
+    "/author/alexa-golden/": "author__alexa-golden",
+    "/web-stories/latest-ideas-for-older-women-thin-hair/": "web-stories__latest-ideas-for-older-women-thin-hair"
+  },
+  "meta": {
+    "/": {
+      "title": "AI Hairstyle Changer &amp; Haircut Generator – Try On Haircuts Online",
+      "description": "Our virtual AI haircut generator matches styles to your face shape. Upload a selfie and try 100+ hairstyles on your face in seconds. Free version available!",
+      "ogImage": "https://therighthairstyles.com/wp-content/uploads/2024/11/The-Right-Hairstyles-Free-AI-Hairstyle-Generator.jpg",
+      "lang": "en"
+    },
+    "/10-best-jane-fonda-hairstyles/": {
+      "title": "30 Best Jane Fonda Hairstyles",
+      "description": "",
+      "ogImage": "https://i0.wp.com/therighthairstyles.com/wp-content/uploads/2013/12/jane-fonda-hairstyles-featured.jpg?fit=1280%2C720&amp;ssl=1",
+      "lang": "en"
+    },
+    "/bobs-for-round-faces/": {
+      "title": "50 Stylish and Sassy Bobs for Round Faces",
+      "description": "View the most flattering bobs for round faces. Our list of 50 styles presents texture, volume, and face-framing layers.",
+      "ogImage": "https://i0.wp.com/therighthairstyles.com/wp-content/uploads/2015/07/bobs-for-round-faces-featured.jpg?fit=1280%2C720&amp;ssl=1",
+      "lang": "en"
+    },
+    "/category/celebrity-hairstyles/": {
+      "title": "Celebrity Hairstyles and Haircuts in 2026 - The Right Hairstyles",
+      "description": "Want to know more about celebrity hairstyles? Find the latest and trendy celebrity haircuts and styles in 2026 at The Right Hairstyles.",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "/category/hair-advice/": {
+      "title": "Professional Hair Advice - The Right Hairstyles",
+      "description": "Get advice on how to get a perfect hairstyle, know top hairstylists’ secrets and learn to explain what you want from your next trim.",
+      "ogImage": "",
+      "lang": "en"
+    },
+    "/author/abby-burns/": {
+      "title": "Abby Burns, Author at The Right Hairstyles",
+      "description": "",
+      "ogImage": "https://secure.gravatar.com/avatar/79145d8e43869f9bd2fdb4eb12b2fe56?s=500&amp;d=mm&amp;r=g",
+      "lang": "en"
+    },
+    "/author/alexa-golden/": {
+      "title": "Alexa Golden, Author at The Right Hairstyles",
+      "description": "",
+      "ogImage": "https://secure.gravatar.com/avatar/43ac513d11f495ee369956633d9bd0c0?s=500&amp;d=mm&amp;r=g",
+      "lang": "en"
+    },
+    "/web-stories/latest-ideas-for-older-women-thin-hair/": {
+      "title": "Haircuts for Older Women with Thin Hair: Latest Editors' Picks",
+      "description": "Haircuts for older women with thin hair can’t be limited to short bobs or pixies. Here, we have picked the latest hairstyles that will help you look stylish and alluring while being yourself.",
+      "ogImage": "https://therighthairstyles.com/wp-content/uploads/2024/04/Top-Stylish-Haircuts-for-Older-Women-with-Thin-Hair.jpg",
+      "lang": "en"
+    }
+  }
+}

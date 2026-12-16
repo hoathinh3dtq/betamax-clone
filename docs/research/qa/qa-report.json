@@ -7,13 +7,46 @@
     {
       "route": "/",
       "viewport": "desktop",
-      "signal": 0.1133,
-      "noise": 0.0315,
-      "delta": 0.0818,
+      "signal": 0.1072,
+      "noise": 0.0147,
+      "delta": 0.0925,
       "flagged": true
     },
     {
       "route": "/",
+      "viewport": "mobile",
+      "signal": 0.2584,
+      "noise": 0.0121,
+      "delta": 0.2462,
+      "flagged": true
+    },
+    {
+      "route": "/10-best-jane-fonda-hairstyles/",
+      "viewport": "desktop",
+      "signal": 0.2469,
+      "noise": 0,
+      "delta": 0.2469,
+      "flagged": true
+    },
+    {
+      "route": "/10-best-jane-fonda-hairstyles/",
+      "viewport": "mobile",
+      "signal": 0.5461,
+      "noise": 0.0404,
+      "delta": 0.5058,
+      "flagged": true
+    },
+    {
+      "route": "/bobs-for-round-faces/",
+      "viewport": "desktop",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+      "signal": null,
+      "noise": null,
+      "delta": null,
+      "flagged": true
+    },
+    {
+      "route": "/bobs-for-round-faces/",
       "viewport": "mobile",
       "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
       "signal": null,
@@ -22,51 +55,85 @@
       "flagged": true
     },
     {
-      "route": "/10-best-jane-fonda-hairstyles/",
+      "route": "/category/celebrity-hairstyles/",
       "viewport": "desktop",
-      "signal": 0.2469,
-      "noise": 0.0282,
-      "delta": 0.2187,
+      "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://therighthairstyles.com/category/celebrity-hairstyles/\", waiting until \"networkidle\"\u001b[22m\n",
+      "signal": null,
+      "noise": null,
+      "delta": null,
       "flagged": true
     },
     {
-      "route": "/10-best-jane-fonda-hairstyles/",
+      "route": "/category/celebrity-hairstyles/",
       "viewport": "mobile",
-      "signal": 0.5054,
-      "noise": 0,
-      "delta": 0.5054,
+      "signal": 0.1335,
+      "noise": 0.0797,
+      "delta": 0.0538,
+      "flagged": true
+    },
+    {
+      "route": "/category/hair-advice/",
+      "viewport": "desktop",
+      "signal": 0.0191,
+      "noise": 0.0254,
+      "delta": 0,
+      "flagged": false
+    },
+    {
+      "route": "/category/hair-advice/",
+      "viewport": "mobile",
+      "signal": 0.1097,
+      "noise": 0.0149,
+      "delta": 0.0947,
       "flagged": true
     },
     {
       "route": "/author/abby-burns/",
       "viewport": "desktop",
-      "signal": 0.0056,
-      "noise": 0.0394,
+      "signal": 0.0348,
+      "noise": 0.0392,
       "delta": 0,
       "flagged": false
     },
     {
       "route": "/author/abby-burns/",
       "viewport": "mobile",
-      "signal": 0,
-      "noise": 0,
-      "delta": 0,
-      "flagged": false
+      "signal": 0.0305,
+      "noise": 0.0212,
+      "delta": 0.0093,
+      "flagged": true
     },
     {
-      "route": "/category/celebrity-hairstyles/",
+      "route": "/author/alexa-golden/",
       "viewport": "desktop",
-      "signal": 0.0356,
-      "noise": 0.0388,
+      "error": "page.goto: net::ERR_SOCKET_NOT_CONNECTED at https://therighthairstyles.com/author/alexa-golden/\nCall log:\n\u001b[2m  - navigating to \"https://therighthairstyles.com/author/alexa-golden/\", waiting until \"networkidle\"\u001b[22m\n",
+      "signal": null,
+      "noise": null,
+      "delta": null,
+      "flagged": true
+    },
+    {
+      "route": "/author/alexa-golden/",
+      "viewport": "mobile",
+      "signal": 0.0036,
+      "noise": 0.0366,
       "delta": 0,
       "flagged": false
     },
     {
-      "route": "/category/celebrity-hairstyles/",
+      "route": "/web-stories/latest-ideas-for-older-women-thin-hair/",
+      "viewport": "desktop",
+      "signal": 0.8514,
+      "noise": 0,
+      "delta": 0.8514,
+      "flagged": true
+    },
+    {
+      "route": "/web-stories/latest-ideas-for-older-women-thin-hair/",
       "viewport": "mobile",
-      "signal": 0.111,
-      "noise": 0.0288,
-      "delta": 0.0822,
+      "signal": 0.8122,
+      "noise": 0.4219,
+      "delta": 0.3903,
       "flagged": true
     }
   ]
